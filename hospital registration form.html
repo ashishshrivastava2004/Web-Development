@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit-appointment" method="POST">
+  <h2>Hospital Appointment Form</h2>
+
+  <label for="patientName">Patient Name:</label><br>
+  <input type="text" id="patientName" name="patientName" required><br><br>
+
+  <label for="age">Age:</label><br>
+  <input type="number" id="age" name="age" min="0"><br><br>
+
+  <label>Gender:</label><br>
+  <input type="radio" id="ptMale" name="ptGender" value="Male">
+  <label for="ptMale">Male</label>
+  <input type="radio" id="ptFemale" name="ptGender" value="Female">
+  <label for="ptFemale">Female</label>
+  <input type="radio" id="ptOther" name="ptGender" value="Other">
+  <label for="ptOther">Other</label><br><br>
+
+  <label for="contactNumber">Contact Number:</label><br>
+  <input type="tel" id="contactNumber" name="contactNumber" required><br><br>
+
+  <label for="ptEmail">Email:</label><br>
+  <input type="email" id="ptEmail" name="ptEmail"><br><br>
+
+  <label for="apptDate">Appointment Date:</label><br>
+  <input type="date" id="apptDate" name="apptDate" required><br><br>
+
+  <label for="apptTime">Appointment Time:</label><br>
+  <input type="time" id="apptTime" name="apptTime" required><br><br>
+
+  <label for="department">Department:</label><br>
+  <select id="department" name="department">
+    <option value="general">General Practice</option>
+    <option value="cardiology">Cardiology</option>
+    <option value="pediatrics">Pediatrics</option>
+    <option value="orthopedics">Orthopedics</option>
+  </select><br><br>
+
+  <label for="symptoms">Symptoms:</label><br>
+  <textarea id="symptoms" name="symptoms" rows="4" cols="40"></textarea><br><br>
+
+  <input type="checkbox" id="emergency" name="emergency" value="Yes">
+  <label for="emergency" style="color: red; font-weight: bold;">Is this an emergency?</label><br><br>
+
+  <button type="submit">Book Appointment</button>
+</form>
+</body>
+</html>

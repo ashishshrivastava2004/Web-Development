@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit-feedback" method="POST">
+  <h2>Online Feedback Form</h2>
+
+  <label for="feedbackName">Name:</label><br>
+  <input type="text" id="feedbackName" name="feedbackName"><br><br>
+
+  <label for="feedbackEmail">Email:</label><br>
+  <input type="email" id="feedbackEmail" name="feedbackEmail" required><br><br>
+
+  <label>Rating:</label><br>
+  <input type="radio" id="rate1" name="rating" value="1"><label for="rate1">1</label>
+  <input type="radio" id="rate2" name="rating" value="2"><label for="rate2">2</label>
+  <input type="radio" id="rate3" name="rating" value="3"><label for="rate3">3</label>
+  <input type="radio" id="rate4" name="rating" value="4"><label for="rate4">4</label>
+  <input type="radio" id="rate5" name="rating" value="5"><label for="rate5">5</label><br><br>
+
+  <label for="feature">Favorite Feature:</label><br>
+  <select id="feature" name="feature">
+    <option value="ui">User Interface</option>
+    <option value="speed">Speed/Performance</option>
+    <option value="support">Customer Support</option>
+  </select><br><br>
+
+  <label for="suggestions">Suggestions:</label><br>
+  <textarea id="suggestions" name="suggestions" rows="4" cols="35"></textarea><br><br>
+
+  <label>Would you recommend us?</label><br>
+  <input type="radio" id="recYes" name="recommend" value="Yes">
+  <label for="recYes">Yes</label>
+  <input type="radio" id="recNo" name="recommend" value="No">
+  <label for="recNo">No</label><br><br>
+
+  <button type="submit">Submit</button>
+</form>
+</body>
+</html>

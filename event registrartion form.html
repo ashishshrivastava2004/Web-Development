@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit-event" method="POST">
+  <h2>Event Registration Form</h2>
+
+  <label for="eventName">Name:</label><br>
+  <input type="text" id="eventName" name="eventName" required><br><br>
+
+  <label for="eventEmail">Email:</label><br>
+  <input type="email" id="eventEmail" name="eventEmail" required><br><br>
+
+  <label for="eventPhone">Phone Number:</label><br>
+  <input type="tel" id="eventPhone" name="eventPhone"><br><br>
+
+  <label for="eventDate">Event Date:</label><br>
+  <input type="date" id="eventDate" name="eventDate"><br><br>
+
+  <label for="participants">Number of Participants:</label><br>
+  <input type="number" id="participants" name="participants" min="1" value="1"><br><br>
+
+  <label>Meal Preference:</label><br>
+  <input type="radio" id="veg" name="meal" value="Vegetarian">
+  <label for="veg">Vegetarian</label>
+  <input type="radio" id="nonveg" name="meal" value="Non-Vegetarian">
+  <label for="nonveg">Non-Vegetarian</label><br><br>
+
+  <label for="tshirt">T-Shirt Size:</label><br>
+  <select id="tshirt" name="tshirt">
+    <option value="s">Small</option>
+    <option value="m">Medium</option>
+    <option value="l">Large</option>
+    <option value="xl">X-Large</option>
+  </select><br><br>
+
+  <input type="checkbox" id="terms" name="terms" required>
+  <label for="terms">I agree to the Terms & Conditions</label><br><br>
+
+  <button type="submit">Register</button>
+</form>
+</body>
+</html>
